@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "hudDelayMilliseconds": 180,
+  "bindings": [
+    { "digit": 1, "name": "Finder", "bundleID": "com.apple.finder" },
+    { "digit": 2, "name": "Safari", "bundleID": "com.apple.Safari" },
+    { "digit": 3, "name": "TextEdit", "bundleID": "com.apple.TextEdit" }
+  ]
+}

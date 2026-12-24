@@ -1,0 +1,54 @@
+# macOS、编辑器和工具缓存
+.DS_Store
+._*
+.idea/
+.vscode/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+__pycache__/
+*.py[cod]
+
+# 本机构建、日志与归档
+.build/
+build/
+dist/
+*.app/
+*.app.backup/
+*.dSYM/
+*.zip
+*.dmg
+*.pkg
+*.log
+*.pid
+*.noindex/
+backups/
+.taste-skill/
+docs/research/
+docs/VALIDATION.md
+
+# 本地身份和凭据
+.env
+.env.*
+*.p12
+*.pfx
+*.key
+*.pem
+*.cer
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.keychain-db
+signing.json
+package-password
+
+# 只提交通用示例
+config.json
+config.previous.json
+config-before-*.json
+*-config.json
+*-imported.json
+migration-*
+verification*.json
+registration-*/
